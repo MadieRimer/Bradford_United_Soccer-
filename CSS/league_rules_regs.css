@@ -1,0 +1,46 @@
+main{
+    border: 1px solid black;
+    padding: 20px;
+    background-color: white;
+}
+
+#content{
+    padding: 30px;
+    padding-bottom: 520px;
+}
+
+#home_button{
+    margin-top: 10px;
+    background-color: #252428;
+    border: 2px solid black;
+    height: 30px;
+    width: 55px;
+    border-radius: 10%;
+}
+
+#home_button a:link{
+    color: white;
+}
+
+#home_button a:hover{
+    color: gray;
+}
+
+#home_button a:visited{
+    color: cornsilk;
+}
+
+body{
+    background-color: #b30f0e;
+}
+
+.center_text{
+    color: white;
+    text-align: center;
+    padding-top: 10px;
+}
+
+footer{
+    background-color: #252428;
+    padding-bottom: 50px;
+}

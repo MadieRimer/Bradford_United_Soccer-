@@ -1,0 +1,75 @@
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+h1{
+    text-align: center;
+    color: #b30f0e;
+    padding: 20px;
+    margin-bottom: 10px;
+}
+
+form{
+    padding: 20px;
+    margin: 0 auto;
+    border: 5px solid #e81114;
+    width: 40%;
+}
+
+legend{
+    font-weight: 600;
+    color: darkred;
+}
+
+input, select, fieldset{
+    margin: 10px 0;
+}
+
+select{
+    padding: 5px 0;
+    width: 210px;
+}
+
+label{
+    margin-right: 100px;
+    margin-left: 10px;
+}
+
+#gender{
+    margin-right: 120px;
+}
+
+#parent1{
+    margin-right: 142px;
+}
+
+#parent2{
+    margin-right: 68px;
+}
+
+input[type="text"]{
+    width: 200px;
+    height: 25px;
+}
+
+input [type="checkbox"]{
+    margin-left: 175px;
+}
+
+#buttons{
+    text-align: center;
+}
+
+#submit, #reset{
+    width: 120px;
+    height: 40px;
+    font-size: 18px;
+    border: none;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.gender_mf{
+    margin-right: 75px;
+}
+

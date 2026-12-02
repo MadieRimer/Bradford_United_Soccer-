@@ -1,0 +1,144 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+a{
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.logo img{
+    width: 70px;
+}
+
+.nav_bar{
+    display: flex;
+    height: 90px;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #252428;
+}
+
+.nav_list{
+    display: flex;
+    list-style-type: none;
+    gap: 50px;
+    color: white;
+}
+
+.nav_list a:link{
+    color: white;
+}
+
+.sign-up{
+    border-color: white;
+
+}
+
+.nav_list_item a:link{
+    color: white;
+}
+
+.sub_menu{
+    display: none;
+    position: absolute;
+}
+
+.hamburger_menu{
+    display: none;
+    position: absolute;
+}
+
+a:hover{
+    color: red;
+}
+
+.nav_list_item:hover .sub_menu{
+    display: block;
+    list-style-type: none;
+}
+
+.sub_menu li:first-of-type{
+    margin-top: 24px;
+}
+
+.sub_menu li{
+    border-top: 1px solid white;
+    padding: 10px 0;
+    background-color: black;
+}
+
+.sub_menu a:visited{
+    color: maroon;
+}
+
+.sub_menu a:hover{
+    color: red;
+}
+
+.sub_menu a:link{
+    color: white;
+}
+
+.nav_list_hamburger_menu{
+    display: none;
+}
+
+.nav_list_item button{
+    background-color: #b30f0e;
+    height: 35px;
+    width: 70px;
+    border-radius: 15%;
+    border: none;
+} 
+
+.nav_list_item button a:link{
+    color: white;
+}
+
+.nav_list_item button a:hover{
+    color: black;
+}
+
+.nav_list_item button a:visited{
+    color: black;
+}
+
+@media (max-width: 1000px){
+    .nav_list{
+        display: none;
+    }
+
+    .logo{
+        margin-left: 70px;
+        width: 100%;
+    }
+
+    .hamburger_menu{
+        display: block;
+        right: 15px;
+        top: 10px;
+        width: 100px;
+    }
+
+    .hamburger_menu{
+        width: 50px;
+    }
+
+    .hamburger_menu:hover .nav_list_hamburger_menu{
+        display: block;
+        list-style-type: none;
+    }
+
+    .nav_list_hamburger_menu li{
+        border-top: 1px solid black;
+        padding: 10px;
+        margin-right: 6px;
+    }
+}
